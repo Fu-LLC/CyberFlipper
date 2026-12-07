@@ -218,3 +218,4 @@
 | 2026-12-04 | CVE-2026-139934 | Microsoft | Azure API Management (APIM) | windows | [WINDOWS](CVE_Daily/2026-12-04/CVE-2026-139934_WINDOWS.txt) |
 | 2026-12-04 | CVE-2026-80325 | Ping Identity | PingIDM | windows, linux | [WINDOWS](CVE_Daily/2026-12-04/CVE-2026-80325_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-04/CVE-2026-80325_LINUX.txt) |
 | 2026-12-04 | CVE-2026-80326 | Ping Identity | PingIDM | windows, linux | [WINDOWS](CVE_Daily/2026-12-04/CVE-2026-80326_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-04/CVE-2026-80326_LINUX.txt) |
+| 2026-12-07 | CVE-2026-145693 | Microsoft | Exchange Server | windows | [WINDOWS](CVE_Daily/2026-12-07/CVE-2026-145693_WINDOWS.txt) |
