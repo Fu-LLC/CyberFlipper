@@ -219,3 +219,7 @@
 | 2026-12-04 | CVE-2026-80325 | Ping Identity | PingIDM | windows, linux | [WINDOWS](CVE_Daily/2026-12-04/CVE-2026-80325_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-04/CVE-2026-80325_LINUX.txt) |
 | 2026-12-04 | CVE-2026-80326 | Ping Identity | PingIDM | windows, linux | [WINDOWS](CVE_Daily/2026-12-04/CVE-2026-80326_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-04/CVE-2026-80326_LINUX.txt) |
 | 2026-12-07 | CVE-2026-145693 | Microsoft | Exchange Server | windows | [WINDOWS](CVE_Daily/2026-12-07/CVE-2026-145693_WINDOWS.txt) |
+| 2026-12-09 | CVE-2026-142748 | Microsoft | .NET Framework | windows | [WINDOWS](CVE_Daily/2026-12-09/CVE-2026-142748_WINDOWS.txt) |
+| 2026-12-09 | CVE-2026-145717 | F5 | BIG-IP APM | linux, network | [LINUX](CVE_Daily/2026-12-09/CVE-2026-145717_LINUX.txt) [NETWORK](CVE_Daily/2026-12-09/CVE-2026-145717_NETWORK.txt) |
+| 2026-12-09 | CVE-2026-144435 | F5 | AI Guardrails and Red Team | network | [NETWORK](CVE_Daily/2026-12-09/CVE-2026-144435_NETWORK.txt) |
+| 2026-12-09 | CVE-2026-131530 | Cisco | Secure Email Gateway | network | [NETWORK](CVE_Daily/2026-12-09/CVE-2026-131530_NETWORK.txt) |
