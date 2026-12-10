@@ -223,3 +223,7 @@
 | 2026-12-09 | CVE-2026-145717 | F5 | BIG-IP APM | linux, network | [LINUX](CVE_Daily/2026-12-09/CVE-2026-145717_LINUX.txt) [NETWORK](CVE_Daily/2026-12-09/CVE-2026-145717_NETWORK.txt) |
 | 2026-12-09 | CVE-2026-144435 | F5 | AI Guardrails and Red Team | network | [NETWORK](CVE_Daily/2026-12-09/CVE-2026-144435_NETWORK.txt) |
 | 2026-12-09 | CVE-2026-131530 | Cisco | Secure Email Gateway | network | [NETWORK](CVE_Daily/2026-12-09/CVE-2026-131530_NETWORK.txt) |
+| 2026-12-10 | CVE-2026-136858 | JetBrains | TeamCity | windows, linux | [WINDOWS](CVE_Daily/2026-12-10/CVE-2026-136858_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-10/CVE-2026-136858_LINUX.txt) |
+| 2026-12-10 | CVE-2026-147577 | Fortinet | FortiAnalyzer and FortiManager | network | [NETWORK](CVE_Daily/2026-12-10/CVE-2026-147577_NETWORK.txt) |
+| 2026-12-10 | CVE-2026-0342 | Palo Alto Networks | PAN-OS | network | [NETWORK](CVE_Daily/2026-12-10/CVE-2026-0342_NETWORK.txt) |
+| 2026-12-10 | CVE-2026-105519 | Microsoft | Windows | windows | [WINDOWS](CVE_Daily/2026-12-10/CVE-2026-105519_WINDOWS.txt) |
