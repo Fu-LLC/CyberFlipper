@@ -227,3 +227,4 @@
 | 2026-12-10 | CVE-2026-147577 | Fortinet | FortiAnalyzer and FortiManager | network | [NETWORK](CVE_Daily/2026-12-10/CVE-2026-147577_NETWORK.txt) |
 | 2026-12-10 | CVE-2026-0342 | Palo Alto Networks | PAN-OS | network | [NETWORK](CVE_Daily/2026-12-10/CVE-2026-0342_NETWORK.txt) |
 | 2026-12-10 | CVE-2026-105519 | Microsoft | Windows | windows | [WINDOWS](CVE_Daily/2026-12-10/CVE-2026-105519_WINDOWS.txt) |
+| 2026-12-11 | CVE-2026-140097 | Vite | Vite | windows, linux | [WINDOWS](CVE_Daily/2026-12-11/CVE-2026-140097_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-11/CVE-2026-140097_LINUX.txt) |
