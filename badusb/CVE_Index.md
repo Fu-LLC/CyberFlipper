@@ -230,3 +230,13 @@
 | 2026-12-11 | CVE-2026-140097 | Vite | Vite | windows, linux | [WINDOWS](CVE_Daily/2026-12-11/CVE-2026-140097_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-11/CVE-2026-140097_LINUX.txt) |
 | 2026-12-15 | CVE-2026-142119 | ONLYOFFICE | Workspace | windows, linux | [WINDOWS](CVE_Daily/2026-12-15/CVE-2026-142119_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-15/CVE-2026-142119_LINUX.txt) |
 | 2026-12-15 | CVE-2026-123903 | Broadcom | VMware vCenter Server | network | [NETWORK](CVE_Daily/2026-12-15/CVE-2026-123903_NETWORK.txt) |
+| 2026-12-16 | CVE-2022-32793 | Apple | Multiple Products | linux, macos | [LINUX](CVE_Daily/2026-12-16/CVE-2022-32793_LINUX.txt) [MACOS](CVE_Daily/2026-12-16/CVE-2022-32793_MACOS.txt) |
+| 2026-12-16 | CVE-2022-26771 | Apple | Multiple Products | linux, macos | [LINUX](CVE_Daily/2026-12-16/CVE-2022-26771_LINUX.txt) [MACOS](CVE_Daily/2026-12-16/CVE-2022-26771_MACOS.txt) |
+| 2026-12-16 | CVE-2024-3157 | Google | Chromium | windows | [WINDOWS](CVE_Daily/2026-12-16/CVE-2024-3157_WINDOWS.txt) |
+| 2026-12-16 | CVE-2026-120017 | SAP | NetWeaver AS ABAP and ABAP Platform | windows, linux | [WINDOWS](CVE_Daily/2026-12-16/CVE-2026-120017_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-16/CVE-2026-120017_LINUX.txt) |
+| 2026-12-16 | CVE-2025-29927 | Vercel | Next.js | windows, linux | [WINDOWS](CVE_Daily/2026-12-16/CVE-2025-29927_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-16/CVE-2025-29927_LINUX.txt) |
+| 2026-12-16 | CVE-2026-86934 | Claris | FileMaker Server | windows, linux | [WINDOWS](CVE_Daily/2026-12-16/CVE-2026-86934_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-16/CVE-2026-86934_LINUX.txt) |
+| 2026-12-16 | CVE-2026-58072 | Veeam | Service Provider Console | windows, linux | [WINDOWS](CVE_Daily/2026-12-16/CVE-2026-58072_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-16/CVE-2026-58072_LINUX.txt) |
+| 2026-12-16 | CVE-2026-58073 | Veeam | Service Provider Console | windows, linux | [WINDOWS](CVE_Daily/2026-12-16/CVE-2026-58073_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-16/CVE-2026-58073_LINUX.txt) |
+| 2026-12-16 | CVE-2026-41225 | F5 | BIG-IP | network | [NETWORK](CVE_Daily/2026-12-16/CVE-2026-41225_NETWORK.txt) |
+| 2026-12-16 | CVE-2025-54249 | Adobe | Experience Manager | windows, linux | [WINDOWS](CVE_Daily/2026-12-16/CVE-2025-54249_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-16/CVE-2025-54249_LINUX.txt) |
