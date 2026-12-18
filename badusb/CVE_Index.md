@@ -240,3 +240,6 @@
 | 2026-12-16 | CVE-2026-58073 | Veeam | Service Provider Console | windows, linux | [WINDOWS](CVE_Daily/2026-12-16/CVE-2026-58073_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-16/CVE-2026-58073_LINUX.txt) |
 | 2026-12-16 | CVE-2026-41225 | F5 | BIG-IP | network | [NETWORK](CVE_Daily/2026-12-16/CVE-2026-41225_NETWORK.txt) |
 | 2026-12-16 | CVE-2025-54249 | Adobe | Experience Manager | windows, linux | [WINDOWS](CVE_Daily/2026-12-16/CVE-2025-54249_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-16/CVE-2025-54249_LINUX.txt) |
+| 2026-12-17 | CVE-2026-151754 | Barracuda Networks | Email Security Gateway (ESG) | windows, linux | [WINDOWS](CVE_Daily/2026-12-17/CVE-2026-151754_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-17/CVE-2026-151754_LINUX.txt) |
+| 2026-12-17 | CVE-2026-154269 | Drupal | Core | windows, linux | [WINDOWS](CVE_Daily/2026-12-17/CVE-2026-154269_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-17/CVE-2026-154269_LINUX.txt) |
+| 2026-12-17 | CVE-2026-133146 | Ping Identity | PingAM | windows, linux | [WINDOWS](CVE_Daily/2026-12-17/CVE-2026-133146_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-17/CVE-2026-133146_LINUX.txt) |
