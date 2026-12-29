@@ -259,3 +259,6 @@
 | 2026-12-23 | CVE-2026-156441 | Quantum | CatDV | windows, linux | [WINDOWS](CVE_Daily/2026-12-23/CVE-2026-156441_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-23/CVE-2026-156441_LINUX.txt) |
 | 2026-12-23 | CVE-2026-125615 | Six Apart | Movable Type | windows, linux | [WINDOWS](CVE_Daily/2026-12-23/CVE-2026-125615_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-23/CVE-2026-125615_LINUX.txt) |
 | 2026-12-23 | CVE-2026-144980 | Six Apart | Movable Type | windows, linux | [WINDOWS](CVE_Daily/2026-12-23/CVE-2026-144980_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-23/CVE-2026-144980_LINUX.txt) |
+| 2026-12-28 | CVE-2026-152654 | SonicWall | SMA1000 Appliances | network | [NETWORK](CVE_Daily/2026-12-28/CVE-2026-152654_NETWORK.txt) |
+| 2026-12-28 | CVE-2026-139968 | Six Apart | Movable Type | windows, linux | [WINDOWS](CVE_Daily/2026-12-28/CVE-2026-139968_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-28/CVE-2026-139968_LINUX.txt) |
+| 2026-12-28 | CVE-2026-155261 | Rocket Software | Rocket Terminal Emulator | windows, linux | [WINDOWS](CVE_Daily/2026-12-28/CVE-2026-155261_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-28/CVE-2026-155261_LINUX.txt) |
