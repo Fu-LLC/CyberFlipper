@@ -262,3 +262,7 @@
 | 2026-12-28 | CVE-2026-152654 | SonicWall | SMA1000 Appliances | network | [NETWORK](CVE_Daily/2026-12-28/CVE-2026-152654_NETWORK.txt) |
 | 2026-12-28 | CVE-2026-139968 | Six Apart | Movable Type | windows, linux | [WINDOWS](CVE_Daily/2026-12-28/CVE-2026-139968_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-28/CVE-2026-139968_LINUX.txt) |
 | 2026-12-28 | CVE-2026-155261 | Rocket Software | Rocket Terminal Emulator | windows, linux | [WINDOWS](CVE_Daily/2026-12-28/CVE-2026-155261_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-28/CVE-2026-155261_LINUX.txt) |
+| 2026-12-29 | CVE-2026-161211 | Validator | Nu.Validator | windows, linux | [WINDOWS](CVE_Daily/2026-12-29/CVE-2026-161211_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-29/CVE-2026-161211_LINUX.txt) |
+| 2026-12-29 | CVE-2026-52728 | pluginsGLPI | GenericObject | windows, linux | [WINDOWS](CVE_Daily/2026-12-29/CVE-2026-52728_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-29/CVE-2026-52728_LINUX.txt) |
+| 2026-12-29 | CVE-2020-15175 | GLPI Project / Teclib | GLPI | windows, linux | [WINDOWS](CVE_Daily/2026-12-29/CVE-2020-15175_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-29/CVE-2020-15175_LINUX.txt) |
+| 2026-12-29 | CVE-2026-149358 | CAREL | boss Supervisors | windows, linux | [WINDOWS](CVE_Daily/2026-12-29/CVE-2026-149358_WINDOWS.txt) [LINUX](CVE_Daily/2026-12-29/CVE-2026-149358_LINUX.txt) |
